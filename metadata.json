@@ -1,0 +1,8 @@
+{
+  "name": "Blog & Content Management Platform",
+  "description": "A modern, highly performant full-stack Blog and CMS application with multi-role access control, rich-text editing, analytics, and interactive reader features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
